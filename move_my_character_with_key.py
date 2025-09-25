@@ -60,6 +60,10 @@ while running:
         x = 25
     elif x > 800 - 30:
         x = 800 - 30
+    if y < 35:
+        y =35
+    elif y > 600 - 35:
+        y = 600 - 35
     x += lr * 5
     y += ud * 5
     delay(0.05)
