@@ -6,7 +6,7 @@ character = load_image('animation_sheet.png')
 
 def handle_events():
     global running, lr, ud
-    global x, y
+    global x, y, action
     events = get_events()
 
     for event in events:
@@ -17,6 +17,7 @@ def handle_events():
                 running = False
             elif event.key == SDLK_RIGHT:
                 lr += 1
+                action = 100
             elif event.key == SDLK_LEFT:
                 lr -= 1
             elif event.key == SDLK_UP:
@@ -39,11 +40,12 @@ y = 600 // 2
 frame = 0
 lr = 0
 ud = 0
+action = 300
 
 while running:
     clear_canvas()
     background.clip_draw(0, 0, 1280, 1024, 400, 300)
-    character.clip_draw(frame*100, 300, 100, 100, x, y)
+    character.clip_draw(frame*100, action, 100, 100, x, y)
     update_canvas()
     handle_events()
     frame = (frame + 1) % 8
