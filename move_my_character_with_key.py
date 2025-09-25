@@ -43,10 +43,12 @@ ud = 0
 while running:
     clear_canvas()
     background.clip_draw(0, 0, 1280, 1024, 400, 300)
-    character.clip_draw(frame*100, 300, 100, 100, x, 300)
+    character.clip_draw(frame*100, 300, 100, 100, x, y)
     update_canvas()
     handle_events()
     frame = (frame + 1) % 8
+    x += lr * 5
+    y += ud * 5
     delay(0.05)
 
 close_canvas()
