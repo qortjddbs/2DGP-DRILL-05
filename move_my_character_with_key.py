@@ -8,7 +8,7 @@ running = True
 
 while running:
     clear_canvas()
-    background.draw(400, 300)
+    background.clip_draw(0, 0, 1280, 1024, 400, 300)
     character.clip_draw(0, 100, 100, 100, 400, 300)
     update_canvas()
 
