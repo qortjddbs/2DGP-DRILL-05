@@ -1,3 +1,4 @@
+# DRILL #05 제출 - 2022180016 백성윤
 from pico2d import *
 
 open_canvas()
