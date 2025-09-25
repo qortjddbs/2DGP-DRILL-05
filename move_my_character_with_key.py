@@ -20,15 +20,19 @@ def handle_events():
                 action = 100
             elif event.key == SDLK_LEFT:
                 lr -= 1
+                action = 0
             elif event.key == SDLK_UP:
                 ud += 1
+
             elif event.key == SDLK_DOWN:
                 ud -= 1
         elif event.type == SDL_KEYUP:
             if event.key == SDLK_RIGHT:
                 lr -= 1
+                action = 300
             elif event.key == SDLK_LEFT:
                 lr += 1
+                action = 200
             elif event.key == SDLK_UP:
                 ud -= 1
             elif event.key == SDLK_DOWN:
