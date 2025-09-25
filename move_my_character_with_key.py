@@ -5,7 +5,8 @@ background = load_image('TUK_GROUND.png')
 character = load_image('animation_sheet.png')
 
 def handle_events():
-    global running
+    global running, dir
+    global x
     events = get_events()
     for event in events:
         if event.type == SDL_QUIT:
@@ -17,6 +18,7 @@ def handle_events():
 running = True
 x = 800 // 2
 frame = 0
+dir = 0
 
 while running:
     clear_canvas()
