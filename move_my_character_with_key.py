@@ -56,6 +56,10 @@ while running:
     update_canvas()
     handle_events()
     frame = (frame + 1) % 8
+    if x < 25:
+        x = 25
+    elif x > 800 - 30:
+        x = 800 - 30
     x += lr * 5
     y += ud * 5
     delay(0.05)
